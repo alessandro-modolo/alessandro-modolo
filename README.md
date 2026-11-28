@@ -18,8 +18,6 @@
 I've spent 13+ years building enterprise software. Today I lead a distributed team of six backend engineers,
 and I still spend 40% of my time hands-on: design, code and lots of code reviews.
 
-<br>
-
 ### 🤖 What I'm into lately
 
 AI agents that automate security remediation: from SAST/SCA finding analysis to pull requests that propose the fix.

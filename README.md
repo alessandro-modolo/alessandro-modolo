@@ -1,34 +1,37 @@
-<!--
-**amodolo/amodolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-### Hi there 👋, I'm Alessandro
+<h1 align="center">Hi, I'm Alessandro 👋</h1>
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/alessandro-modolo)
-[![Mail Badge](https://img.shields.io/badge/Email-3b5998?style=flat-square&logo=mail.ru&logoColor=white)](mailto:alessandro.modolo.1988@gmail.com)
-[![Telegram Badge](https://img.shields.io/badge/-Telegram-0088cc?style=flat-square&logo=Telegram&logoColor=white)](https://t.me/alessandro_modolo)
+<p align="center">
+  <b>Senior Engineering Manager</b> · hands-on technical leadership · AI agents for engineering
+</p>
 
-Welcome to my repo. My name is Alessandro, I'm a software staff eng with more than 10 years of experience on the JavaEE stack. I'm passionate about back-end technologies (not only Java 🤓)
+<p align="center">
+  <img alt="Java" src="https://img.shields.io/badge/Java-1f2937?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-1f2937?style=for-the-badge&logo=springboot&logoColor=6DB33F">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1f2937?style=for-the-badge&logo=postgresql&logoColor=4169E1">
+  <img alt="Apache Kafka" src="https://img.shields.io/badge/Kafka-1f2937?style=for-the-badge&logo=apachekafka&logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-1f2937?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-1f2937?style=for-the-badge&logo=kubernetes&logoColor=326CE5">
+</p>
 
-Solving problems and finding patterns to do it in the best way possible, that's what I really ❤️ to do.
+<br>
 
-### Languages and Tools:
-<p>
-    <img width="15%" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/sass-lang/sass-lang-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/springio/springio-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/expressjs/expressjs-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/angular/angular-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/docker/docker-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/heroku/heroku-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/postgresql/postgresql-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/oracle/oracle-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg" />
-    <img width="15%" src="https://www.vectorlogo.zone/logos/github/github-ar21.svg" />
+I've spent 13+ years building enterprise software. Today I lead a distributed team of six backend engineers,
+and I still spend 40% of my time hands-on: design, code and lots of code reviews.
+
+<br>
+
+### 🤖 What I'm into lately
+
+AI agents that automate security remediation: from SAST/SCA finding analysis to pull requests that propose the fix.
+Plus reusable agent skills for code reviews, pull requests and product requirements docs.
+
+### 🍖 Off the keyboard
+
+Barbecue cooking.
+
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/alessandro-modolo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:alessandro.modolo.1988@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
